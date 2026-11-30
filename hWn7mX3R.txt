@@ -406,10 +406,16 @@ acestream://d8141538ee44f1a0f441b4457111187b980a758b
 acestream://cb8e491202df292afc5cd4be387b9bd3ebb590ca
 #EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%203.png" ,M+ Baloncesto 3 abcd - E
 acestream://abcd123456789012345678901234567890123456
-#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%204.png" ,M+ Baloncesto 4 abcd - E
-acestream://abcd123456789012345678901234567890123456
-#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%205.png" ,M+ Baloncesto 5 abcd - E
-acestream://abcd123456789012345678901234567890123456
+#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%203.png" ,M+ Baloncesto 3 1a03 - E
+acestream://1a03d0a200849796398f508e950d3c3a41c59f4d
+#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%204.png" ,M+ Baloncesto 4 6a9d - E
+acestream://6a9da101b68835b428cb08c2c42efb69da656eb8
+#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%204.png" ,M+ Baloncesto 4 fdde - E2
+acestream://fdde7f38688aaf033eb05388915afc65b07db1d6
+#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%205.png" ,M+ Baloncesto 5 194f - E
+acestream://194fe19cb8bc0e6e93af9d47105bb163827a0124
+#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%205.png" ,M+ Baloncesto 5 604c - E2
+acestream://604c09ed995f81adc86c32631517394f9efb1bbf
 #EXTINF:-1 group-title="M+ Deportes" tvg-logo="https://raw.githubusercontent.com/crecio-358/Test/refs/heads/main/actualizaci%C3%B3n_lista_logo.jpg" ,🌟IMPORTANTE ACTUALIZACIÓN🌟
 https://acestream.short.gy/actualizacion_lista
 #EXTINF:-1 group-title="M+ Deportes" tvg-id="Movistar Plus+ HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Movistar%20Plus%2B.png" ,M Plus+  f989 - E
