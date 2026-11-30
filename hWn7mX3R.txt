@@ -404,8 +404,6 @@ acestream://de8a95f3fe13c8e8350d0cc42356c2e97f2ea373
 acestream://d8141538ee44f1a0f441b4457111187b980a758b
 #EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%202.png" ,M+ Baloncesto 2 cb8e - E2
 acestream://cb8e491202df292afc5cd4be387b9bd3ebb590ca
-#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%203.png" ,M+ Baloncesto 3 abcd - E
-acestream://abcd123456789012345678901234567890123456
 #EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%203.png" ,M+ Baloncesto 3 1a03 - E
 acestream://1a03d0a200849796398f508e950d3c3a41c59f4d
 #EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%204.png" ,M+ Baloncesto 4 6a9d - E
