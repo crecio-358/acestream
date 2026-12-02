@@ -59,8 +59,8 @@ acestream://8272d1ed95cdd8945c248ce488fa26bd435fb71f
 https://acestream.short.gy/actualizacion_lista
 #EXTINF:-1 group-title="LaLiga" tvg-id="M+ LaLiga BAR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20BAR.png" ,LaLiga TV BAR  3c49  -  E
 acestream://3c49188ac3b8fa1f6661ee49213387b1a12e0502
-#EXTINF:-1 group-title="LaLiga" tvg-id="M+ LaLiga BAR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20BAR.png" ,LaLiga TV BAR  870b  -  E2
-acestream://870b4b4d88a409d99f42f55fff09521e17eb8def
+#EXTINF:-1 group-title="LaLiga" tvg-id="M+ LaLiga BAR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20BAR.png" ,LaLiga TV BAR  46d2  -  E2
+acestream://46d227244497b5258b4d06fe079a634aa7be8ebc
 #EXTINF:-1 group-title="LaLiga" tvg-id="M+ LaLiga TV HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%20TV.png" ,M+ LaLiga  a0b7  -  E
 acestream://a0b794839c3d095ad594139b0b349169b7ea9e19
 #EXTINF:-1 group-title="LaLiga" tvg-id="M+ LaLiga TV HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%20TV.png" ,M+ LaLiga  076f  -  E
@@ -113,16 +113,16 @@ acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
 
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" ,DAZN LaLiga  ff09 - E
 acestream://ff0999e4e6bfed81fc236b2a8283be63a0ba03f6
+#EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" ,DAZN LaLiga  7c11 - E
+acestream://7c11e2a3b65de18c1462c8d8d97d2370ceea6d7f
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" ,DAZN LaLiga  9cec - E
 acestream://9cec30664ffb87f00306dbc0270d1c1d5cddddc9
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" ,DAZN LaLiga  f618 - E
 acestream://f618df013e4ba903c1e006018fed19f44a66d0eb
-#EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" ,DAZN LaLiga  7c11 - E
-acestream://7c11e2a3b65de18c1462c8d8d97d2370ceea6d7f
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" ,DAZN LaLiga  d231 - E
 acestream://d2313a40320aa2ebc2ec16409e8fd2344357efe9
-#EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" ,DAZN LaLiga  13c6 - E2
-acestream://13c69c7df19c8c323800d5a3dc6da20f38e295e4
+#EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" ,DAZN LaLiga  330f - E2
+acestream://330f62a0032b8fa6de9c4ff10ec307f3c9a64bba
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" ,DAZN LaLiga  474c - E2
 acestream://474c09e3e2f551d97b6da4f08ba903799cf7e8e2
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" ,DAZN LaLiga  d159 - NE
@@ -522,8 +522,8 @@ acestream://c1a33f2b1bcb5c1bcdef5b3cd37460268b77a0dd
 acestream://753d4b1f7c4ef43238b5cf23b05572b550a44eee
 #EXTINF:-1 group-title="M+ Deportes" tvg-id="M+ Deportes 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%203.png" ,M+ Deportes 3  39fe - NL
 acestream://39fefdecfc953dcf6e7c589739bf486c2e605ed0
-#EXTINF:-1 group-title="M+ Deportes" tvg-id="M+ Deportes 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%204.png" ,M+ Deportes 4  0275 - E
-acestream://02756a3de1a72772635549421604b164d423c124
+#EXTINF:-1 group-title="M+ Deportes" tvg-id="M+ Deportes 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%204.png" ,M+ Deportes 4  3bc1 - E
+acestream://3bc13b46cf1e1c927ffb7a6b90639bcf111efb91
 #EXTINF:-1 group-title="M+ Deportes" tvg-id="M+ Deportes 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%204.png" ,M+ Deportes 4  aabc - E2
 acestream://aabc797c7fa011ad4ad08b7bdaa9dc61e2cfb5ed
 #EXTINF:-1 group-title="M+ Deportes" tvg-id="M+ Deportes 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%204.png" ,M+ Deportes 4  87e3 - E2
@@ -623,8 +623,8 @@ acestream://b0a599aaed4bf00674f24ca7ca2e70e5ef82af1e
 acestream://4f800ef186b90fdf5b4e0c063bc2a7b379898340
 #EXTINF:-1 group-title="M+ LaLiga Hypermotion" tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20Hypermotion%202.png" ,LaLiga Hypermotion 2  422a - E2
 acestream://422afb32da823e83fcca5702f907628423da8286
-#EXTINF:-1 group-title="M+ LaLiga Hypermotion" tvg-id="LaLiga TV Hypermotion 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20Hypermotion%203.png" ,LaLiga Hypermotion 3  6421 - E
-acestream://6421ee4421d67ba399d0a3b1e72ff7ead9a29cb4
+#EXTINF:-1 group-title="M+ LaLiga Hypermotion" tvg-id="LaLiga TV Hypermotion 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20Hypermotion%203.png" ,LaLiga Hypermotion 3  632b - E
+acestream://632b22ad3d774b1011e20879108123f1da6326c7
 #EXTINF:-1 group-title="M+ LaLiga Hypermotion" tvg-id="LaLiga TV Hypermotion 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20Hypermotion%203.png" ,LaLiga Hypermotion 3  589d - E2
 acestream://589dfc625c0ddcd9960e40aaf8235ea58705f784
 #EXTINF:-1 group-title="M+ LaLiga Hypermotion" tvg-id="LaLiga TV Hypermotion 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20Hypermotion%204.png" ,LaLiga Hypermotion 4  a4b1 - E2
@@ -636,10 +636,10 @@ https://acestream.short.gy/actualizacion_lista
 acestream://a2bbcf0998b529b38fbca51836d6f09635310712
 #EXTINF:-1 group-title="Eurosport" tvg-id="Eurosport 1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%201.png" ,Eurosport 1  0c87 - E
 acestream://0c875e3b7827dc275a4fe529b5f339677c857d72
+#EXTINF:-1 group-title="Eurosport" tvg-id="Eurosport 1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%201.png" ,Eurosport 1  e1b8 - E2
+acestream://e1b859d6fdb5c9bc872bf6ba02c8cd21f1d4f6bf
 #EXTINF:-1 group-title="Eurosport" tvg-id="Eurosport 1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%201.png" ,Eurosport 1  9e8e - E2
 acestream://9e8e05bd143f702daa900c6ab1a2491e7159d43a
-#EXTINF:-1 group-title="Eurosport" tvg-id="Eurosport 1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%201.png" ,Eurosport 1  63fa - E2
-acestream://63fadd3305634481e9cf210663b5730cf5fae478
 #EXTINF:-1 group-title="Eurosport" tvg-id="Eurosport 1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%201.png" ,Eurosport 1  bae9 - NE
 acestream://bae98f69fbf867550b4f73b4eb176dae84d7f909
 #EXTINF:-1 group-title="Eurosport" tvg-id="Eurosport 1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%201.png" ,Eurosport 1  714e - NE
@@ -695,8 +695,8 @@ acestream://cebd40d3df6d45314ea155cd4edcf908bb81ae03
 acestream://8670df538a11c6ec97b3f634981ddc4409ca0333
 #EXTINF:-1 group-title="Otros" tvg-id="Cuatro HD" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/canal/C4" ,CUATRO  8d66 - NE
 acestream://8d66979e705a8b532b9243bbc0862c0f1c734ef0
-#EXTINF:-1 group-title="Otros" tvg-id="Telecinco HD" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/canal/T5" ,Telecinco  3d37  89d1 - E
-acestream://89d11458b0c935e8d017a2bef7d08db1c24b26ec
+#EXTINF:-1 group-title="Otros" tvg-id="Telecinco HD" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/canal/T5" ,Telecinco  3d37  c780 - E
+acestream://c7809593eecdcd18cb917cc7cc6168852d8bfbb2
 #EXTINF:-1 group-title="Otros" tvg-id="Telecinco HD" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/canal/T5" ,Telecinco  3d37
 acestream://3d376333ee90d6db3d413fc5764ef635882076f5
 #EXTINF:-1 group-title="Otros" tvg-id="Telecinco HD" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/canal/T5" ,Telecinco  5133 - NE
