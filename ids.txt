@@ -19,7 +19,7 @@
 {
 "name": " ",
 "image": "https://raw.githubusercontent.com/crecio-358/Test/refs/heads/main/auto_update.jpeg",
-"url": ""
+"url": "http://enlacedeejemplo.com/ejemplo"
 }
 ]
 }
