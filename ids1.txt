@@ -7,7 +7,7 @@
 {
 "name": "IDs",
 "image": "https://raw.githubusercontent.com/crecio-358/Test/refs/heads/main/foto_ids.png",
-"url": "https://raw.githubusercontent.com/crecio-358/acestream/refs/heads/main/hWn7mX3R.txt"
+"url": "https://raw.githubusercontent.com/crecio-358/acestream/refs/heads/main/hWn7mX3R1.txt"
 }
 ],
 "stations": [
