@@ -13,7 +13,7 @@ https://github.com/crecio-358/Test/raw/refs/heads/main/Presentaci%C3%B3n%20Notic
 
 #EXTINF:-1 group-title="🌟NOVEDADES🌟" tvg-logo="https://raw.githubusercontent.com/crecio-358/Test/refs/heads/main/actualizaci%C3%B3n_lista_logo.jpg" ,🌟IMPORTANTE ACTUALIZACIÓN🌟
 https://acestream.short.gy/actualizacion_lista
-#EXTINF:-1 group-title="🌟NOVEDADES🌟" tvg-logo="https://raw.githubusercontent.com/crecio-358/Test/refs/heads/main/actualiza_15dic.jpeg" ,O TE QUEDARÁS SIN VER NADA
+#EXTINF:-1 group-title="🌟NOVEDADES🌟" tvg-logo="https://raw.githubusercontent.com/crecio-358/Test/refs/heads/main/actualiza_15dic.jpeg" ,🌟O TE QUEDARÁS SIN VER NADA‼️
 https://acestream.short.gy/actualizacion_lista
 #EXTINF:-1 group-title="🌟NOVEDADES🌟" tvg-logo="https://raw.githubusercontent.com/crecio-358/Test/refs/heads/main/system-update-icon-update-symbol-in-progress-flat-design-sign-on-a-white-background-free-vector.jpg" ,VERSION DEFINITIVA ACESTREAM
 https://acestream.short.gy/tutorial22abril
