@@ -529,8 +529,8 @@ acestream://190a81938c2ddc6fe97758271f8c48f4db31c28a
 acestream://8f982a0d6e3196c12d0034142b65008321150f7c
 #EXTINF:-1 group-title="M+ Deportes" tvg-id="M+ Deportes 7" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%205.png" ,M+ Deportes 7  45dd - E
 acestream://45ddb149a5f50319e99045949f7bb632c8b1d894
-#EXTINF:-1 group-title="M+ Deportes" tvg-id="M+ Deportes 7" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%205.png" ,M+ Deportes 7  c564 - E2
-acestream://c56462109818f72cf5d6894d062ffe87e15f704f
+#EXTINF:-1 group-title="M+ Deportes" tvg-id="M+ Deportes 7" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%205.png" ,M+ Deportes 7  5a35 - E2
+acestream://5a35df3a4d5fc23264d6731c02a390e06418d0fa
 #EXTINF:-1 group-title="M+ Deportes" tvg-id="M+ Deportes 7" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%205.png" ,M+ Deportes 7  a8df - E2
 acestream://a8df6411b6376c9b322a8913eaa65c85ac536d02
 #EXTINF:-1 group-title="M+ Deportes" tvg-id="M+ Deportes 7" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%207.png" ,M+ Deportes 7  f7fa - NE
