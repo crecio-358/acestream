@@ -335,10 +335,6 @@ acestream://2f9211669499f413dab1a490198afab2a9b4b57c
 acestream://11cbb5346d28af0b972e646832f4be23dd39502d
 #EXTINF:-1 group-title="DAZN MotoGP" tvg-id="DAZN MotoGP" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20MotoGP.png" ,DAZN MotoGP  2a05 - NE6
 acestream://2a05a020dfe97aaa0665bb7551022868b2a88b36
-#EXTINF:-1 group-title="DAZN MotoGP" tvg-id="Sky Sport MotoGP" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20MotoGP.png" ,Sky Sport MotoGP (ita)  fb1a - E
-acestream://fb1af5d29b4beec0163b72238f7acc4d7b74565d
-#EXTINF:-1 group-title="DAZN MotoGP" tvg-id="Sky Sport MotoGP" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20MotoGP.png" ,Sky Sport MotoGP (ita)  ff89 - E
-acestream://ff89146e791c2e6b153bd9c3bc0ac7feaac0bb36
 
 #EXTINF:-1 group-title="Baloncesto" tvg-id="DAZN Baloncesto" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto.png" ,DAZN Baloncesto 040f - E
 acestream://040f24b2a366bf34fa97a9f264f76439a69bb7f0
