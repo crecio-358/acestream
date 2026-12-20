@@ -91,9 +91,9 @@ acestream://5007b960a00fa6fac1bfd6bf56f3af0e8d755991
 acestream://10f8af53bf8e80bea85c3da2fcdfc8d67a0fdb85
 #EXTINF:-1 group-title="LaLiga" tvg-id="DAZN LaLiga 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga%202.png" ,DAZN LaLiga 2  ed8d - E2
 acestream://ed8ddc50935a8455f87feacd05f77aa3ebc47841
-#EXTINF:-1 group-title="LaLiga" tvg-id="SKY Sports LaLiga" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Sky%20Sports%2016.png" ,SKY LaLiga (latino)  1fa5 - E2
+#EXTINF:-1 group-title="LaLiga" tvg-id="SKY Sports LaLiga" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Sky%20Sports%2016.png" ,SKY LaLiga (ita)  1fa5 - E2
 acestream://1fa594e33630eb69d67c4351704f74f91e4b5c3a
-#EXTINF:-1 group-title="LaLiga" tvg-id="SKY Sports LaLiga" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Sky%20Sports%2016.png" ,SKY LaLiga (latino)  3f3a - E2
+#EXTINF:-1 group-title="LaLiga" tvg-id="SKY Sports LaLiga" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Sky%20Sports%2016.png" ,SKY LaLiga (ita)  3f3a - E2
 acestream://3f3a445cb430731b4b2ed64f5b8836d9e1efab89
 
 
