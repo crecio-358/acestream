@@ -12,19 +12,9 @@
 ],
 "stations": [
 {
-"name": "🌟ACTUALIZAMOS FORMATO🌟",
-"image": "https://raw.githubusercontent.com/crecio-358/Test/refs/heads/main/actualizamos_formato.png",
-"url": "https://acestream.short.gy/actualizamos_formato"
-},
-{
-"name": "🌟NUEVA APP CANALPEER🌟",
+"name": "NUEVA APP CANALPEER",
 "image": "https://raw.githubusercontent.com/crecio-358/Test/refs/heads/main/canalpeer_logo.png",
 "url": "https://acestream.short.gy/canalpeer"
-},
-{
-"name": " ",
-"image": "https://raw.githubusercontent.com/crecio-358/Test/refs/heads/main/auto_update.jpeg",
-"url": "http://enlacedeejemplo.com/ejemplo"
 }
 ]
 }
