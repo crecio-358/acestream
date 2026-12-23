@@ -207,18 +207,22 @@ acestream://3d4a0549e7812c22cedcb1d79a79064a17fb7636
 acestream://857f6e7439f8a915b2d5bac7e4fa5acd059acb8f
 #EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%202.png" ,M+ Baloncesto 2 5df1 - E
 acestream://5df103dc969a9395a27d9cfc8366fcbd85fc063c
-#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%202.png" ,M+ Baloncesto 2 4856 - E
-acestream://48560b90a60b0824b9444d0e0d4f46f74dae1a08
+#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%202.png" ,M+ Baloncesto 2 7fe7 - E
+acestream://7fe78c23f7bd2c365a77ca05747adebd7e76bcbd
+#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%202.png" ,M+ Baloncesto 2 e356 - E2
+acestream://e3569d58b643d0d5ce833ceba8394fa0bfa6733e
 #EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%203.png" ,M+ Baloncesto 3 7054 - E
 acestream://7054dc430d2e8cc13f2d4a726c744f9b68cd7d3a
+#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%203.png" ,M+ Baloncesto 3 e39f - E
+acestream://e39f9a6341065de6ac2e31f7741e81dcf75564e6
 #EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%203.png" ,M+ Baloncesto 3 d3ef - E2
 acestream://d3ef29903f8ec9e5c8b8d20243646be19f233089
-#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%204.png" ,M+ Baloncesto 4 c255 - E
-acestream://c2555aea01cc0bdf5864d5272150b17f93a871b9
+#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%204.png" ,M+ Baloncesto 4 8e79 - E
+acestream://8e79f99fcb204e9fc45b67fcbf069f63c7b146e1
 #EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%204.png" ,M+ Baloncesto 4 e01c - E2
 acestream://e01c8d655cb8e8b7bb9630dc4352f82ea595b281
-#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%205.png" ,M+ Baloncesto 5 ae23 - E
-acestream://ae233126733d737170f119fb71a75cfe0e58cf9f
+#EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%205.png" ,M+ Baloncesto 5 2dda - E
+acestream://2dda4cc6895e64e677bbc0992a4f9a46fed7bde6
 #EXTINF:-1 group-title="Baloncesto" tvg-id="M+ Baloncesto 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%205.png" ,M+ Baloncesto 5 48bc - E2
 acestream://48bce686e397a14f85fccd4429f235743500a112
 
@@ -350,10 +354,10 @@ acestream://8d1dc57716dc46438dd8d682238082634278bcbf
 acestream://62a5750be4d2218b1064f83afaac4770fd92350d
 #EXTINF:-1 group-title="Eurosport" tvg-id="Eurosport 1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%201.png" ,Eurosport 1  1b0b - NL (RUSO)
 acestream://1b0bc4d4dcd609d3c092712e721392b199f50a62
+#EXTINF:-1 group-title="Eurosport" tvg-id="Eurosport 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%202.png" ,Eurosport 2  ad75 - E
+acestream://ad754cc609ee0efc371ef2f129d57b53ffb76ebe
 #EXTINF:-1 group-title="Eurosport" tvg-id="Eurosport 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%202.png" ,Eurosport 2  620c - E
 acestream://620c5a7c832d7e23f772b2c586317bbb1b31d93f
-#EXTINF:-1 group-title="Eurosport" tvg-id="Eurosport 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%202.png" ,Eurosport 2  95b4 - E
-acestream://95b4a701f6744315668812c6a212499edeffd4f2
 #EXTINF:-1 group-title="Eurosport" tvg-id="Eurosport 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%202.png" ,Eurosport 2  5d6e - E2
 acestream://5d6ec861f0d762ea0bdc1a76a392c240f2c41a16
 #EXTINF:-1 group-title="Eurosport" tvg-id="Eurosport 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%202.png" ,Eurosport 2  32fc - NE3
